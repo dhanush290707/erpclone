@@ -1,0 +1,158 @@
+.login{
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, #0F2027, #203A43, #2C5364);
+    display: flex;
+}
+
+.login .leftpanel{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #6DD5ED;
+    justify-content: center;
+    width: 400px;
+}
+
+.login .leftpanel h1{
+    font-size: 40px;
+    margin: 0;
+}
+
+.login .leftpanel p{
+    font-size: 20px;
+    margin: 0;
+    margin-top: 10px;
+}
+
+.login .rightpanel{
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login .rightpanel .card{
+    width: 300px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    background: linear-gradient(145deg, #ffffff, #f1f1f1);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+    border-radius: 14px;
+    color: #2C3E50;
+}
+
+.login .rightpanel .card input{
+    width: 100%;
+    height: 30px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+}
+
+.login .rightpanel .card input:focus{
+    border: 1px solid #6DD5ED;
+}
+
+.login .rightpanel .card button{
+    width: 100%;
+    height: 30px;
+    background: #6DD5ED;
+    border: none;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+:focus{
+  outline: none;
+}
+
+.login .rightpanel .card button:hover{
+    background: #44adda;
+}
+
+.login .rightpanel p span{
+    color: #6DD5ED;
+    cursor: pointer;
+}
+
+.login .overlay{
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background: rgb(0,0,0,0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login .overlay .signup{
+    width: 300px;
+    height: 600px;
+    background: #F2F0EF;
+    position: relative;
+    border-radius: 5px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.login .overlay .signup .close{
+    border: none;
+    background: none;
+    cursor: pointer;
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}
+
+.login .overlay .signup h2{
+    font-weight: bold;
+    margin: 0;
+    color: #6DD5ED;
+}
+
+.login .overlay .signup label{
+    font-weight: bold;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+.login .overlay .signup input:focus{
+    border: 1px solid #6DD5ED;
+}
+
+.login .overlay .signup input,
+.login .overlay .signup .regButton {
+    width: 100%;              /* same width for both */
+    height: 40px;             /* make them same height */
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 5px 10px;        /* padding inside */
+    box-sizing: border-box;   /* includes padding in width */
+    display: block;
+}
+
+.login .overlay .signup .regButton {
+    background: #6DD5ED;
+    border: none;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+.login .overlay .signup .regButton:hover {
+    background: #44adda;
+}
